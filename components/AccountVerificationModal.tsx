@@ -168,8 +168,8 @@ export default function AccountVerificationModal({
                   </div>
                 )}
 
-                {/* Outras Informações */}
-                <div className="space-y-2 text-sm">
+                {/* Outras Informações - Hidden on Mobile */}
+                <div className="space-y-2 text-sm hidden md:block">
                   {(data.basicInfo?.accountId || data.accountId || data.account_id || data.uid) && (
                     <div className="flex justify-between items-center py-2 border-b border-gray-700/30">
                       <span className="text-gray-400">ID:</span>
