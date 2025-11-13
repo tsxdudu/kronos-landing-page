@@ -12,133 +12,133 @@ const products: Product[] = [
     id: 1,
     name: 'Pacote Especial GOLDEN',
     description: 'Pacote Especial Com Todos Os Kits Golden! Primário, Segundo, Terceiro e Quarto. Pacote (Possibildade De Todos Os Kits Diamantes!)',
-    price: '80,00',
+    price: '79,90',
     oldPrice: '150,00',
     diamonds: 2000,
     image: '/image/pacote-golden.jpg',
     badge: 'POPULAR',
     badgeColor: 'bg-purple-600',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccab4a4a23e'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9db6642133'
   },
   {
     id: 2,
     name: 'Pacote Especial Bunny',
     description: 'Kit Especial Bunny Contendo Pacote Recebível Normal, Coelhão Cor Azul, Coelhão Cor Laranja, Coelhão Cor Amarelo, Coelhão Cor Vermelho, Pose Coelinha Normal.',
-    price: '60,00',
+    price: '79,90',
     oldPrice: '120,00',
     diamonds: 2000,
     image: '/image/pacote-bunny.jpg',
     badge: 'POPULAR',
     badgeColor: 'bg-purple-600',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccad68eb748'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9db24984cd'
   },
   {
     id: 3,
     name: 'Pacote Especial Angelical',
     description: 'Kit Angelical Contendo Todas As Aparências! Mansões E Femininas, Com Bônus De 3k De Diamantes!',
-    price: '50,00',
+    price: '49,90',
     oldPrice: '100,00',
     diamonds: 2000,
     image: '/image/pacote-angelical.jpg',
     badge: 'POPULAR',
     badgeColor: 'bg-purple-600',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccab9df4228'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9d5c4a5fc4'
   },
   {
     id: 4,
     name: 'Pacote Especial Dino',
     description: 'Kit Dino Especial Contendo Todas As Aparências! Do Dino! Com Bônus De 2k De Diamantes!',
-    price: '50,00',
+    price: '49,90',
     oldPrice: '100,00',
     diamonds: 2000,
     image: '/image/pacote-dino.jpg',
     badge: 'ACESSO JÁ',
     badgeColor: 'bg-cyan-500',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccabc4c022e'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9da0d9253d'
   },
   {
     id: 5,
     name: 'Pacote Especial Criminal Dourado',
     description: 'Pacote Especial Criminal Dourado Contendo Todas As Skins Do Painel Criminais, Com Bônus De 3k De Diamantes!',
-    price: '50,00',
+    price: '49,90',
     oldPrice: '100,00',
     diamonds: 2000,
     image: '/image/pacote-criminal.jpg',
     badge: 'POPULAR',
     badgeColor: 'bg-purple-600',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccacb9352ce'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9d97d02941'
   },
   {
     id: 6,
     name: 'Pacote Especial Squid Game',
     description: 'Pacote Especial Squid Game Contendo Item Principal Do Evento (jogador 456, Skin Guarda Rosa Cor Verde, Baratta E Muito Mais!)',
-    price: '50,00',
+    price: '49,90',
     oldPrice: '100,00',
     diamonds: 2000,
     image: '/image/pacote-squid.jpg',
     badge: 'POPULAR',
     badgeColor: 'bg-purple-600',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccace4130d2'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9e87733c9f'
   },
   {
     id: 7,
     name: 'Pacote Especial PUNHO',
     description: 'Pacote Especial PUNHO Contendo Painel Galaxy Hopper, Punho Thunderblast, Punho Luz Prinx, Punho Azarento Uivante! E Punho Meteoro!',
-    price: '50,00',
+    price: '49,90',
     oldPrice: '100,00',
     diamonds: 2000,
     image: '/image/pacote-punho.jpg',
     badge: 'POPULAR',
     badgeColor: 'bg-purple-600',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccad96e1369'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9daee4135f'
   },
   {
     id: 8,
     name: 'Pacote Especial Barbinha',
     description: 'Pacote Especial Barbinha Contendo 2 Skins De Barbinha! Com Bônus De 2k De Diamantes!',
-    price: '40,00',
+    price: '39,90',
     oldPrice: '80,00',
     diamonds: 2000,
     image: '/image/pacote-barbinha.jpg',
     badge: 'ACESSO JÁ',
     badgeColor: 'bg-cyan-500',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccac3249ae2'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9dbcff3dec'
   },
   {
     id: 10,
     name: 'Pacote Especial Super Craque',
     description: 'Pacote Especial Super Craque Contendo Skin Principal Com Bônus De 2k De Diamantes!',
-    price: '40,00',
+    price: '39,90',
     oldPrice: '80,00',
     diamonds: 2000,
     image: '/image/pacote-craque.jpg',
     badge: 'ACESSO JÁ',
     badgeColor: 'bg-cyan-500',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccad13021d3'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9da565568b'
   },
   {
     id: 11,
     name: 'Pacote Especial P90 Corosão Dourada',
     description: 'Pacote Especial P90 Contendo A Primeira P90 Curada, Dourada. 100 Tokens Para Baixar Mais Skins!',
-    price: '40,00',
+    price: '39,90',
     oldPrice: '80,00',
     diamonds: 2000,
     image: '/image/pacote-p90.jpg',
     badge: 'ACESSO JÁ',
     badgeColor: 'bg-cyan-500',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccad33ce349'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9da872bfa8'
   },
   {
     id: 12,
     name: 'Pacote Especial PANTUFAS 2.0',
     description: 'Kit Pantufas 2.0 Contendo Pantufas De Dinos, Pantufas De Tigre, Pantufas De Ursos, Pantufas De Coelhinhos, Pantufas De Unicórnio!',
-    price: '25,00',
+    price: '24,90',
     oldPrice: '50,00',
     diamonds: 2000,
     image: '/image/pacote-pantufas.jpg',
     badge: 'OPORTUNIDADE',
     badgeColor: 'bg-pink-500',
-    paymentLink: 'https://dashboard.veopag.com/pay/68ccadb4c1929'
+    paymentLink: 'https://dashboard.veopag.com/pay/68c9d55a63462'
   },
   {
     id: 13,

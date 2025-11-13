@@ -7,7 +7,7 @@ const testimonials = [
     name: 'Carlos Silva',
     image: '👨‍💼',
     rating: 5,
-    text: 'Comprei os códiguin do naruto e chegaram na hora! Testei todos e funcionaram perfeitamente. Já recomendei para outros colegas.'
+    text: 'Comprei os códiguin da angelical e chegaram na hora! Testei todos e funcionaram perfeitamente. Já recomendei para outros colegas.'
   },
   {
     name: 'Maria Oliveira',
